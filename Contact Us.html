@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us | NUIT LUNE</title>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="contact-page">
+  <header class="contact-header">
+    <p class="contact-topline">A HOUSE OF TIMELESS ACCESSORIES</p>
+
+    <a class="contact-wordmark" href="index.html" aria-label="NUIT LUNE Home">
+      NUIT LUNE
+    </a>
+
+    <nav class="contact-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="PRO.php">Products</a></li>
+        <li><a href="GIFT.php">Gifts</a></li>
+        <li><a href="About Us.html">About Us</a></li>
+        <li><a class="active" href="Contact Us.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="contact-main">
+    <div class="contact-breadcrumb">
+      <span>NUIT LUNE</span>
+      <span aria-hidden="true">/</span>
+      <span>Contact</span>
+    </div>
+
+    <section class="contact-layout" aria-labelledby="contact-title">
+      <div class="contact-story">
+        <p class="contact-eyebrow">WE’RE HERE TO LISTEN</p>
+
+        <h1 id="contact-title">
+          A note to<br />
+          NUIT LUNE.
+        </h1>
+
+        <p class="contact-intro">
+          We'd love to hear from you. Please fill out the form and we will
+          get back to you as soon as possible.
+        </p>
+
+        <figure class="contact-image">
+          <img
+            src="imgs/ring1-489431609-1024x1024.jpg"
+            alt="A silver ring from the NUIT LUNE collection"
+          />
+          <figcaption>THE DETAILS MAKE THE MOMENT</figcaption>
+        </figure>
+      </div>
+
+      <form class="contact-form" action="#" method="post">
+        <div class="contact-form-heading">
+          <p class="contact-form-kicker">SEND US A MESSAGE</p>
+          <h2>How can we help?</h2>
+        </div>
+
+        <div class="contact-field">
+          <label for="name">Full Name</label>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            autocomplete="name"
+            required
+          />
+        </div>
+
+        <div class="contact-field">
+          <label for="email">Email Address</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            autocomplete="email"
+            required
+          />
+        </div>
+
+        <div class="contact-field">
+          <label for="message">Message</label>
+          <textarea
+            id="message"
+            name="message"
+            rows="5"
+            required
+          ></textarea>
+        </div>
+
+        <button type="submit">Send Message <span aria-hidden="true">→</span></button>
+        <p class="contact-form-note">We’ll be glad to hear from you.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="contact-footer">
+    <p>© 2025 NUIT LUNE — All rights reserved.</p>
+
+    <div class="contact-social-links">
+      <a href="#">Instagram</a>
+      <span aria-hidden="true">·</span>
+      <a href="#">Facebook</a>
+      <span aria-hidden="true">·</span>
+      <a href="#">TikTok</a>
+    </div>
+  </footer>
+  <script src="js/cart.js"></script>
+</body>
+</html>
